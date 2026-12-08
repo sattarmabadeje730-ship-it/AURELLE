@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="0" x2="678" y2="760" gradientUnits="userSpaceOnUse"><stop stop-color="#E9DDCD"/><stop offset="1" stop-color="#D5C2A9"/></linearGradient>
+    <linearGradient id="bottle" x1="270" y1="200" x2="500" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#F6EBDD"/><stop offset=".55" stop-color="#D8C3A8"/><stop offset="1" stop-color="#A78C70"/></linearGradient>
+    <linearGradient id="cap" x1="310" y1="170" x2="463" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#8D7052"/><stop offset=".5" stop-color="#D7BD97"/><stop offset="1" stop-color="#A1815D"/></linearGradient>
+    <filter id="blur" x="126" y="546" width="508" height="172" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="21"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h760v760H0z"/>
+  <circle cx="588" cy="139" r="181" fill="#FBF3E6" fill-opacity=".35"/>
+  <path d="M0 555c166-76 285-56 394-18 134 47 217 50 366-21v244H0V555Z" fill="#BDA78C" fill-opacity=".43"/>
+  <path d="M0 646c155-52 286-34 416 7 110 35 218 30 344-7v114H0V646Z" fill="#A88F72" fill-opacity=".3"/>
+  <ellipse cx="380" cy="627" fill="#604B35" fill-opacity=".3" rx="210" ry="38" filter="url(#blur)"/>
+  <path d="M299 218c0-17 14-31 31-31h101c17 0 31 14 31 31v38H299v-38Z" fill="url(#cap)"/>
+  <path d="M310 154c0-11 9-20 20-20h101c11 0 20 9 20 20v33H310v-33Z" fill="#4B3B2E"/>
+  <rect x="261" y="242" width="238" height="389" rx="44" fill="url(#bottle)" stroke="#F8F0E5" stroke-opacity=".9" stroke-width="3"/>
+  <path d="M283 280c0-10 8-18 18-18h9v315c0 11-9 20-20 20h-7V280Z" fill="#FFF9EF" fill-opacity=".4"/>
+  <path d="M286 342h188v175H286z" fill="#F8F3EB" fill-opacity=".87"/>
+  <path d="M304 377h152" stroke="#B99B78" stroke-width="2"/>
+  <text x="380" y="423" fill="#302820" font-family="Georgia,serif" font-size="22" letter-spacing="4" text-anchor="middle">AURÉLLE</text>
+  <text x="380" y="454" fill="#918477" font-family="Arial,sans-serif" font-size="9" letter-spacing="2.2" text-anchor="middle">RADIANCE RENEWAL</text>
+  <text x="380" y="473" fill="#918477" font-family="Arial,sans-serif" font-size="9" letter-spacing="2.2" text-anchor="middle">SERUM</text>
+  <text x="380" y="500" fill="#B99B78" font-family="Georgia,serif" font-size="11" letter-spacing="2" text-anchor="middle">30 ML</text>
+  <path d="M89 522c53-47 93-78 147-98M110 545c52-47 93-78 146-98" stroke="#F8F0E5" stroke-opacity=".54" stroke-width="2"/>
+  <circle cx="598" cy="520" r="5" fill="#F7EBD9"/><circle cx="638" cy="560" r="3" fill="#F7EBD9"/>
+</svg>
